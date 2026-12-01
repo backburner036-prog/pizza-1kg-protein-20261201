@@ -9,6 +9,13 @@ meal while counting like meal prep. Every ingredient comes from a
 regular shop, it bakes in a home oven at 220C in about 30 minutes,
 and any cook can make it the first time. Bake it tonight.
 
+Protein math (why ~130 g is believable, per 100 g figures):
+dough ~35-40 g (flour + 200 g Greek yogurt 0% at ~10 g protein),
+tomato sauce ~5 g, 180 g low-fat mozzarella at ~22 g (~40 g),
+200 g grilled chicken at ~31 g (~62 g) — total ~140 g, so the
+pitch claims a safe ~130 g, under the 150 g rivals claim but
+backed by a per-ingredient breakdown.
+
     "One kilo of pizza. 130 grams of protein. ..."
 """
 
